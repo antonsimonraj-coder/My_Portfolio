@@ -1,2 +1,17 @@
-# My_Portfolio
-Personal portfolio website built using HTML, CSS and JavaScript.
+# Portfolio Website
+
+## About
+Personal portfolio website showcasing projects and skills.
+
+## Technologies Used
+- HTML
+- CSS
+- JavaScript
+
+## Features
+- Responsive design
+- Projects section
+- Contact section
+
+## How to Run
+Open index.html in browser
